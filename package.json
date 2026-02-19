@@ -1,0 +1,19 @@
+{
+  "name": "budget-buddy",
+  "version": "1.0.0",
+  "description": "Full-stack personal finance tracking application",
+  "scripts": {
+    "dev": "cd backend && npm run dev",
+    "install-backend": "cd backend && npm install",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "budget",
+    "finance",
+    "nodejs",
+    "mysql",
+    "express"
+  ],
+  "author": "Eric Martin",
+  "license": "MIT"
+}

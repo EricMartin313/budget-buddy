@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Budget Buddy",
+    "slug": "budget-buddy-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#3b82f6"
+      }
+    },
+    "web": {},
+    "description": "Your personal finance companion for tracking expenses and managing budgets.",
+    "scheme": "budgetbuddy"
+  }
+}

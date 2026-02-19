@@ -1,0 +1,37 @@
+# ============================================================
+# ROOT .gitignore
+# budget-buddy/.gitignore
+# Handles OS and editor files that can appear anywhere in the repo.
+# ============================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encdata
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.iws
+
+# Vim / Emacs swap files
+*.swp
+*.swo
+*~
+\#*\#
